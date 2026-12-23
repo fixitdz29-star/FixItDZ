@@ -1,3 +1,4 @@
+<img width="1855" height="954" alt="Screenshot (1380)" src="https://github.com/user-attachments/assets/195650e7-631a-4405-ad5b-21b99b60b79e" />
 # FixItDZ 🇩🇿
 
 **FixItDZ – Find the Right Professional for Every Job.**
