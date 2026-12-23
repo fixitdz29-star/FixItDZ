@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Create your FixItDZ account and connect with trusted repair professionals."
+    >
+
+    <title>Create Account | FixItDZ</title>
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="images/favicon.png"
+    >
+
+    <link
+        rel="stylesheet"
+        href="register.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+
+    <main class="register-page">
+
+        <section class="register-card">
+
+
+            <!-- Brand -->
+
+            <div class="brand">
+
+                <div class="brand-icon">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+
+                <span>
+                    FixIt<span class="brand-highlight">DZ</span>
+                </span>
+
+            </div>
+
+
+            <!-- Header -->
+
+            <div class="register-header">
+
+                <span class="welcome-badge">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Join FixItDZ
+                </span>
+
+                <h1>
+                    Create Your Account
+                </h1>
+
+                <p>
+                    Join FixItDZ and get started today.
+                </p>
+
+            </div>
+
+
+            <!-- Account Type -->
+
+            <div class="account-type-section">
+
+                <label class="section-label">
+                    What are you looking for?
+                </label>
+
+                <div class="account-options">
+
+                    <label class="account-option">
+
+                        <input
+                            type="radio"
+                            name="accountType"
+                            value="customer"
+                            checked
+                        >
+
+                        <div class="option-content">
+
+                            <div class="option-icon customer-icon">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+
+                            <div>
+                                <strong>Customer</strong>
+
+                                <small>
+                                    Find a trusted professional
+                                </small>
+                            </div>
+
+                            <i class="fa-solid fa-circle-check option-check"></i>
+
+                        </div>
+
+                    </label>
+
+
+                    <label class="account-option">
+
+                        <input
+                            type="radio"
+                            name="accountType"
+                            value="professional"
+                        >
+
+                        <div class="option-content">
+
+                            <div class="option-icon professional-icon">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </div>
+
+                            <div>
+                                <strong>Professional</strong>
+
+                                <small>
+                                    Offer your services
+                                </small>
+                            </div>
+
+                            <i class="fa-solid fa-circle-check option-check"></i>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- Form -->
+
+            <form id="registerForm" novalidate>
+
+
+                <!-- Full Name -->
+
+                <div class="input-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-regular fa-user input-icon"></i>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                        >
+
+                    </div>
+
+                    <small
+                        class="error-message"
+                        id="fullNameError"
+                    ></small>
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="input-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-regular fa-envelope input-icon"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                        >
+
+                    </div>
+
+                    <small
+                        class="error-message"
+                        id="emailError"
+                    ></small>
+
+                </div>
+
+
+                <!-- Username -->
+
+                <div class="input-group">
+
+                    <label for="username">
+                        Username
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-at input-icon"></i>
+
+                        <input
+                            type="text"
+                            id="username"
+                            placeholder="Choose a username"
+                            autocomplete="username"
+                        >
+
+                    </div>
+
+                    <small
+                        class="error-message"
+                        id="usernameError"
+                    ></small>
+
+                </div>
+
+
+                <!-- Password -->
+
+                <div class="input-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-lock input-icon"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="passwordToggle"
+                            aria-label="Show password"
+                        >
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                    <small
+                        class="password-hint"
+                    >
+                        Use at least 6 characters.
+                    </small>
+
+                    <small
+                        class="error-message"
+                        id="passwordError"
+                    ></small>
+
+                </div>
+
+
+                <!-- Confirm Password -->
+
+                <div class="input-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-shield-halved input-icon"></i>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            autocomplete="new-password"
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="confirmPasswordToggle"
+                            aria-label="Show password"
+                        >
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                    <small
+                        class="error-message"
+                        id="confirmPasswordError"
+                    ></small>
+
+                </div>
+
+
+                <!-- Professional Fields -->
+
+                <div
+                    id="professionalFields"
+                    class="professional-fields"
+                >
+
+                    <div class="professional-heading">
+
+                        <div class="professional-heading-icon">
+                            <i class="fa-solid fa-toolbox"></i>
+                        </div>
+
+                        <div>
+
+                            <h2>
+                                Professional Information
+                            </h2>
+
+                            <p>
+                                Tell customers about your services.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Profession -->
+
+                    <div class="input-group">
+
+                        <label for="profession">
+                            Your Profession
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-briefcase input-icon"></i>
+
+                            <select id="profession">
+
+                                <option value="Electrician">
+                                    ⚡ Electrician
+                                </option>
+
+                                <option value="Plumber">
+                                    🚰 Plumber
+                                </option>
+
+                                <option value="Carpenter">
+                                    🪚 Carpenter
+                                </option>
+
+                                <option value="Painter">
+                                    🎨 Painter
+                                </option>
+
+                                <option value="Phone Repair">
+                                    📱 Phone Repair
+                                </option>
+
+                                <option value="Mechanic">
+                                    🚗 Mechanic
+                                </option>
+
+                                <option value="Air Conditioner Repair">
+                                    ❄️ Air Conditioner Repair
+                                </option>
+
+                                <option value="Cleaning">
+                                    🧹 Cleaning
+                                </option>
+
+                                <option value="Mason">
+                                    🏠 Mason
+                                </option>
+
+                                <option value="Computer Repair">
+                                    💻 Computer Repair
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Phone -->
+
+                    <div class="input-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-phone input-icon"></i>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="Enter your phone number"
+                                autocomplete="tel"
+                            >
+
+                        </div>
+
+                        <small
+                            class="error-message"
+                            id="phoneError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- City -->
+
+                    <div class="input-group">
+
+                        <label for="city">
+                            City
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-location-dot input-icon"></i>
+
+                            <input
+                                type="text"
+                                id="city"
+                                placeholder="Enter your city"
+                                autocomplete="address-level2"
+                            >
+
+                        </div>
+
+                        <small
+                            class="error-message"
+                            id="cityError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Description -->
+
+                    <div class="input-group">
+
+                        <label for="description">
+                            About Your Work
+                        </label>
+
+                        <div class="textarea-wrapper">
+
+                            <textarea
+                                id="description"
+                                placeholder="Describe your experience and services..."
+                                maxlength="500"
+                            ></textarea>
+
+                            <span
+                                id="characterCount"
+                                class="character-count"
+                            >
+                                0 / 500
+                            </span>
+
+                        </div>
+
+                        <small
+                            class="error-message"
+                            id="descriptionError"
+                        ></small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Status -->
+
+                <div
+                    id="statusMessage"
+                    class="status-message"
+                    role="alert"
+                ></div>
+
+
+                <!-- Create Button -->
+
+                <button
+                    type="submit"
+                    id="CreateBtn"
+                    class="create-btn"
+                >
+
+                    <span class="btn-text">
+                        Create Account
+                    </span>
+
+                    <i class="fa-solid fa-arrow-right btn-arrow"></i>
+
+                    <i class="fa-solid fa-spinner fa-spin loading-icon"></i>
+
+                </button>
+
+
+            </form>
+
+
+            <!-- Login -->
+
+            <div class="login-area">
+
+                <span>
+                    Already have an account?
+                </span>
+
+                <a href="index.html">
+                    Log in
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Footer -->
+
+            <div class="register-footer">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <span>
+                    Your privacy and security matter to us
+                </span>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <script
+        type="module"
+        src="register.js"
+    ></script>
+
+</body>
+
+</html>

@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Find trusted professionals for repairs, maintenance and everyday services across Algeria."
+    >
+
+    <title>FixItDZ - Find a Professional</title>
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="images/favicon.png"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Home CSS -->
+    <link
+        rel="stylesheet"
+        href="home.css"
+    >
+
+</head>
+
+<body>
+
+<!-- =========================================
+     HEADER
+========================================= -->
+
+<header class="header">
+
+    <!-- Logo -->
+
+    <a
+        href="home-customer.html"
+        class="logo"
+    >
+
+        <span class="logo-icon">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+        </span>
+
+        <span>
+            FixIt<span class="logo-highlight">DZ</span>
+        </span>
+
+    </a>
+
+
+    <!-- Mobile Menu -->
+
+    <button
+        class="menu-btn"
+        id="menuBtn"
+        type="button"
+        aria-label="Open menu"
+    >
+
+        <i class="fa-solid fa-bars"></i>
+
+    </button>
+
+
+    <!-- Navigation -->
+
+    <nav class="nav" id="mainNav">
+
+        <a
+            href="home-customer.html"
+            class="active"
+        >
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Home</span>
+
+        </a>
+
+
+        <a href="#services">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            <span>Services</span>
+
+        </a>
+
+
+        <a href="about.html">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            <span>About</span>
+
+        </a>
+
+
+        <a href="contact.html">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <span>Contact</span>
+
+        </a>
+
+
+        <a
+            href="index.html"
+            id="logoutBtn"
+            class="logout-link"
+        >
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Logout</span>
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     MAIN
+========================================= -->
+
+<main>
+
+
+    <!-- =========================================
+         HERO
+    ========================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Trusted professionals near you
+
+            </div>
+
+
+            <h1>
+
+                Find the right
+                <span>professional</span>
+                for your needs.
+
+            </h1>
+
+
+            <p>
+
+                Find trusted professionals for
+                repairs, maintenance and everyday
+                services quickly and easily with
+                FixItDZ.
+
+            </p>
+
+
+            <div class="hero-actions">
+
+                <a
+                    href="#services"
+                    class="hero-btn"
+                >
+
+                    Explore Services
+
+                    <i class="fa-solid fa-arrow-down"></i>
+
+                </a>
+
+
+                <a
+                    href="#professionals"
+                    class="hero-secondary-btn"
+                >
+
+                    <i class="fa-solid fa-user-group"></i>
+
+                    Find Professionals
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Hero Decoration -->
+
+        <div
+            class="hero-decoration"
+            aria-hidden="true"
+        >
+
+            <div class="tool-icon tool-one">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div class="tool-icon tool-two">
+                <i class="fa-solid fa-wrench"></i>
+            </div>
+
+            <div class="tool-icon tool-three">
+                <i class="fa-solid fa-hammer"></i>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SERVICES
+    ========================================== -->
+
+    <section
+        class="services-section"
+        id="services"
+    >
+
+        <div class="section-heading">
+
+            <span class="section-badge">
+
+                <i class="fa-solid fa-grid-2"></i>
+
+                Our Services
+
+            </span>
+
+
+            <h2>
+                What do you need help with?
+            </h2>
+
+
+            <p>
+
+                Choose a service and discover
+                professionals who can help you
+                with your repair or maintenance needs.
+
+            </p>
+
+        </div>
+
+
+        <!-- Services Grid -->
+
+        <div class="services-grid">
+
+
+            <!-- Electrician -->
+
+            <a
+                href="electrician.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Electrician</h3>
+
+                    <p>
+                        Electrical installation
+                        and repair.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Plumber -->
+
+            <a
+                href="plumber.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-faucet-drip"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Plumber</h3>
+
+                    <p>
+                        Plumbing installation
+                        and repairs.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Carpenter -->
+
+            <a
+                href="carpenter.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-hammer"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Carpenter</h3>
+
+                    <p>
+                        Furniture and wood
+                        work services.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Painter -->
+
+            <a
+                href="painter.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-paint-roller"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Painter</h3>
+
+                    <p>
+                        Professional painting
+                        and decoration.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Mechanic -->
+
+            <a
+                href="mechanic.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-car"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Mechanic</h3>
+
+                    <p>
+                        Vehicle maintenance
+                        and repair.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Phone Repair -->
+
+            <a
+                href="phone.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Phone Repair</h3>
+
+                    <p>
+                        Smartphone repair
+                        and maintenance.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Computer Repair -->
+
+            <a
+                href="computer.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-laptop"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Computer Repair</h3>
+
+                    <p>
+                        Computer troubleshooting
+                        and repair.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Cleaning -->
+
+            <a
+                href="cleaning.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-broom"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Cleaning</h3>
+
+                    <p>
+                        Home and professional
+                        cleaning services.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Air Conditioner -->
+
+            <a
+                href="air conditioner.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-snowflake"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Air Conditioner Repair</h3>
+
+                    <p>
+                        AC installation,
+                        maintenance and repair.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+
+            <!-- Mason -->
+
+            <a
+                href="mason.html"
+                class="service-card"
+            >
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-house"></i>
+                </div>
+
+                <div class="service-info">
+
+                    <h3>Mason</h3>
+
+                    <p>
+                        Construction and
+                        masonry services.
+                    </p>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-arrow-right card-arrow"
+                ></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         PROFESSIONALS
+    ========================================== -->
+
+    <section
+        class="professionals-section"
+        id="professionals"
+    >
+
+        <div class="section-heading">
+
+            <span class="section-badge">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Professionals
+
+            </span>
+
+
+            <h2>
+                Find trusted professionals
+            </h2>
+
+
+            <p>
+
+                Discover professionals registered
+                on FixItDZ and contact the right person
+                for your needs.
+
+            </p>
+
+        </div>
+
+
+        <!-- Professionals will be loaded from Firestore -->
+
+        <div
+            id="professionalsGrid"
+            class="professionals-grid"
+        >
+
+            <div
+                id="professionalsLoading"
+                class="professionals-loading"
+            >
+
+                <i class="fa-solid fa-spinner fa-spin"></i>
+
+                <span>
+                    Loading professionals...
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Empty State -->
+
+        <div
+            id="noProfessionals"
+            class="no-professionals"
+            hidden
+        >
+
+            <div class="empty-icon">
+
+                <i class="fa-solid fa-user-slash"></i>
+
+            </div>
+
+
+            <h3>
+                No professionals available yet
+            </h3>
+
+
+            <p>
+
+                New professionals will appear here
+                once they join FixItDZ.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         HOW IT WORKS
+    ========================================== -->
+
+    <section class="how-section">
+
+        <div class="section-heading">
+
+            <span class="section-badge">
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                How It Works
+
+            </span>
+
+
+            <h2>
+                Getting help is simple
+            </h2>
+
+        </div>
+
+
+        <div class="steps-grid">
+
+
+            <!-- Step 1 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <div class="step-icon">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </div>
+
+                <h3>
+                    Choose a service
+                </h3>
+
+                <p>
+                    Select the type of professional
+                    you need.
+                </p>
+
+            </div>
+
+
+            <!-- Step 2 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <div class="step-icon">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                </div>
+
+                <h3>
+                    Find a professional
+                </h3>
+
+                <p>
+                    Browse available professionals
+                    and their information.
+                </p>
+
+            </div>
+
+
+            <!-- Step 3 -->
+
+            <div class="step-card">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <div class="step-icon">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                </div>
+
+                <h3>
+                    Contact them
+                </h3>
+
+                <p>
+                    Contact the professional directly
+                    using their available information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <i
+                class="fa-solid fa-screwdriver-wrench"
+            ></i>
+
+            FixIt<span>DZ</span>
+
+        </div>
+
+
+        <p>
+
+            Find trusted professionals for
+            repairs and everyday services
+            across Algeria.
+
+        </p>
+
+
+        <div class="footer-line"></div>
+
+
+        <p class="copyright">
+
+            © 2026 FixItDZ.
+            All rights reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script
+    type="module"
+    src="home-customer.js"
+></script>
+
+</body>
+
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="FixItDZ - Find trusted repair and maintenance professionals easily.">
+
+    <title>Login | FixItDZ</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="index.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+        <link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#1e3a8a">
+</head>
+
+<body>
+
+    <!-- Background decoration -->
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+    <main class="login-page">
+
+        <section class="login-card">
+
+            <!-- Logo -->
+            <div class="brand">
+
+                
+                <div class="brand-icon">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+
+                <span>FixIt<span class="brand-highlight">DZ</span></span>
+
+            </div>
+
+
+            <!-- Welcome -->
+            <div class="welcome">
+
+                <span class="welcome-badge">
+                    <i class="fa-solid fa-hand-wave"></i>
+                    Welcome back
+                </span>
+
+                <h1>
+                    Welcome Back <span>👋</span>
+                </h1>
+
+                <p>
+                    Log in to continue to FixItDZ.
+                </p>
+
+            </div>
+
+
+            <!-- Login form -->
+            <form id="loginForm" novalidate>
+
+                <!-- Email -->
+                <div class="input-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-regular fa-envelope input-icon"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                        >
+
+                    </div>
+
+                    <small class="error-message" id="emailError"></small>
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="input-group">
+
+                    <div class="label-row">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+
+                    </div>
+
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-lock input-icon"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="passwordToggle"
+                            aria-label="Show password"
+                        >
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                    <small class="error-message" id="passwordError"></small>
+
+                </div>
+
+
+                <!-- Login button -->
+                <button
+                    type="submit"
+                    id="loginBtn"
+                    class="login-btn"
+                >
+
+                    <span class="btn-text">
+                        Login
+                    </span>
+
+                    <i class="fa-solid fa-arrow-right btn-arrow"></i>
+
+                    <i class="fa-solid fa-spinner fa-spin loading-icon"></i>
+
+                </button>
+
+
+                <!-- Status message -->
+                <div
+                    id="statusMessage"
+                    class="status-message"
+                    role="alert"
+                ></div>
+
+            </form>
+
+
+            <!-- Register -->
+            <div class="register-area">
+
+                <span>
+                    Don't have an account?
+                </span>
+
+                <a href="register.html">
+                    Create an account
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Footer -->
+            <div class="login-footer">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <span>
+                     Your privacy and security matter to us
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script type="module" src="index.js"></script>
+    
+    <script>
+    if ("serviceWorker" in navigator) {
+
+        window.addEventListener("load", () => {
+
+            navigator.serviceWorker
+                .register("./service-worker.js")
+                .then((registration) => {
+
+                    console.log(
+                        "FixItDZ Service Worker registered:",
+                        registration.scope
+                    );
+
+                })
+                .catch((error) => {
+
+                    console.error(
+                        "Service Worker registration failed:",
+                        error
+                    );
+
+                });
+
+        });
+
+    }
+</script>
+
+</body>
+
+</html>
