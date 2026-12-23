@@ -39,3 +39,4 @@ Add the technologies used to build this project here.
 All rights reserved.
 
 Unauthorized copying, reproduction, distribution, or commercial use of this project's source code, design, branding, or other protected materials is prohibited without prior written permission from the project owner.
+
